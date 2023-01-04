@@ -137,12 +137,12 @@ All 3D printed components are made with PETG filament on an Ultimaker S5 printer
 
 ### LIQ HD In-Cage Components
 1. Attached device legs to the top with hot glue. The side with the circular notch faces forward. 
-1. Extend the wires of the male 2-pin connectors by soldering 10” pieces of wire to the ends. Secure with shrink tubing. 
-1. Cover with a 7” piece of color-coded shrink tubing. 
+1. Extend the wires of the male 2-pin connectors by soldering 10” (~25.5cm) pieces of wire to the ends. Secure with shrink tubing. 
+1. Cover with a 7” (~18cm) piece of color-coded shrink tubing. 
 1. Thread the wire ends through the top of the device and out each leg. Red wires go left, black wires go right. 
-1. Strip each wire end about ¼”. 
-1. For each sipper, cut a 3” x ¼” piece of copper foil tape. 
-1. Mark the tape ¾” from one end. 
+1. Strip each wire end about ¼” (~1cm). 
+1. For each sipper, cut a 3” x ¼” (~8cm x 1cm)piece of copper foil tape. 
+1. Mark the tape ¾” (~2cm) from one end. 
 1. Solder in place with the tip of the wire on the marking. 
 1. To secure the copper tape to each sipper clip, carefully fold the tape in half (adhesive side out). 
 1. Remove the paper backing without bending the copper tape. 
