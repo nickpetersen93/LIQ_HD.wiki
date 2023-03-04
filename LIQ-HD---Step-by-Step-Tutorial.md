@@ -29,13 +29,14 @@ Kable Kontrol™ Heat Shrink Tubing - 2:1 Polyolefin – 1/8” - 10’ Black | 
 Translucent Clear PRO Series PETG Filament - 2.85mm (1kg) (or equivalent) | MatterHackers (M-A9A-GJF6) | MatterHackers (M-A9A-GJF6) | 1 | 55.00 | 55.00
 Black PRO Series PETG Filament - 2.85mm (1kg) (or equivalent) | MatterHackers (M-M82-QGPE) | MatterHackers (M-M82-QGPE) | 2 | 55.00 | 110
 Purple MH Build Series PLA Filament - 2.85mm (1kg) (or equivalent) | MatterHackers(M-ZR7-0EQU) | MatterHackers(M-ZR7-0EQU) | 1 | 20.87 | 20.87
-Food Safe Clear Epoxy Resin 1 Gallon | ZDSpoxy (B07VZBC6CZ) | Amazon (727040490164) | 1 | 89.98 | 89.98
+Food Safe Clear Epoxy Resin 1 Gallon | ZDSpoxy (B07VZBC6CZ) or **ArtResin (AR1GAL) | Amazon (727040490164) or **ArtResin (AR1GAL) | 1 | 89.98 or 129.00 | 89.98 or 129.00
 One-Hole Rubber Stoppers Size 5.5 – Pack of 28 | Grainger (16ZD52) | Grainger (16ZD52) | 2 | 22.71 | 45.42
 1.5” Straight Sipper Tube (custom order request) | Ancare (OT-99) | Ancare (OT-99) | 36 | 1.77 | 63.72
 ¼” Conductive Copper Tape | Bertech (CFT-1/4) | Digi-Key (4393-CFT-1/4-ND) | 1 | 11.84 | 11.84
   |   |   |   |   |Total | 656.66
   |   |   |   |   |Average Price per Cage | 36.48
-*Alternatively, Adafruit Grand Central M4 Express featuring the SAMD51 (Adafruit 4064 - $39.95)
+*Alternatively, Adafruit Grand Central M4 Express featuring the SAMD51 (Adafruit 4064 - $39.95). NOT FULLY TESTED.
+**ArtResin is USA made with its food-safe testing/certifications [readily available](https://www.artresin.com/blogs/artresin/artresin-passes-food-safety-tests)
 
 
 ### Tools for assembly
@@ -124,7 +125,7 @@ All 3D printed components are made with PETG filament on an Ultimaker S5 printer
    * SdFat (for Adafruit Grand Central M4 Express only)
 1. Download the LIQ HD Arduino Code (https://github.com/nickpetersen93/LIQ_HD).
    * If you are using an Arduino Mega microcontroller, open “LIQ_HD_Ardunio_Mega”
-   * If you are using an Adafruit Grand Central M4 Express microcontroller, open “LIQ_HD_Adafruit_Grand_Central”.
+   * If you are using an Adafruit Grand Central M4 Express microcontroller, open “LIQ_HD_Adafruit_Grand_Central”. NOT FULLY TESTED.
 1. Move the folder to your main Arduino project director folder (usually Documents/Arduino).
 1. Double click on any .ino file in the folder to open the code in the Arduino IDE. Alternatively, open directly from the Arduino IDE. 
    * Important: The folder name must match the name of the main .ino file (i.e.  “LIQ_HD_Ardunio_Mega.ino”) for the code to open properly. 
@@ -156,7 +157,8 @@ All 3D printed components are made with PETG filament on an Ultimaker S5 printer
 1. Finally, label each in-cage device. 
 
 ### Bottles
-1. 3D printed bottles are coated internally with food-safe epoxy resin to prevent leaks from occurring. 
+1. 3D printed bottles are coated internally with food-safe epoxy resin to prevent leaks from occurring 
+([ZDSChem Epoxy FDA Food Grade Certificate 2022 from SGS (PDF)](https://github.com/nickpetersen93/LIQ_HD/files/10889273/ZDSChem.Epoxy.FDA.Food.Grade.Certificate2022.pdf)). 
 1. In a well-ventilated space, carefully measure equal volumes of part A and part B. 
 1. Combine 1:1 parts A and B in a disposable container. 
 1. Mix until fully incorporated, about 2 minutes. Be careful not to produce bubbles. 
