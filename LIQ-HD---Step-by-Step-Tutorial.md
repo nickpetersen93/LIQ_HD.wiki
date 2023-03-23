@@ -35,8 +35,11 @@ One-Hole Rubber Stoppers Size 5.5 – Pack of 28 | Grainger (16ZD52) | Grainger 
 ¼” Conductive Copper Tape | Bertech (CFT-1/4) | Digi-Key (4393-CFT-1/4-ND) | 1 | 11.84 | 11.84
   |   |   |   |   |Total | 656.66
   |   |   |   |   |Average Price per Cage | 36.48
+
 *Alternatively, Adafruit Grand Central M4 Express featuring the SAMD51 (Adafruit 4064 - $39.95). NOT FULLY TESTED.
+
 **Updated from original resistive touchscreen (discontinued) 
+
 ***ArtResin is USA made with its food-safe testing/certifications [readily available](https://www.artresin.com/blogs/artresin/artresin-passes-food-safety-tests)
 
 
