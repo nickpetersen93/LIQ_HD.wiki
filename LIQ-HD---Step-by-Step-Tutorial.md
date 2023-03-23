@@ -10,7 +10,7 @@ Welcome to the LIQ_HD wiki!
 Item | Manufacturer (Product #) | Distributor (Product #) | Qty. | Price/Unit ($USD) | Total ($USD)
 -- | -- | -- | -- | -- | --
 *Arduino Mega 2560 Rev3 | Arduino (A000067) | Digi-Key (1050-1018-ND) | 1 | 48.40 | 48.40
-2.8” Capacitive Touch Shield | Adafruit (1651) | Digi-Key (1528-1027-ND) | 1 | 34.95 | 34.95
+2.8” Capacitive Touch Shield | Adafruit (1947) | Digi-Key (1528-1050-ND) | 1 | 44.95 | 44.95
 Adafruit Data Logging Shield | Adafruit (1141) | Digi-Key (1528-1044-ND) | 1 | 13.95 | 13.95
 Shield Stacking Headers for Arduino | Adafruit (85) | Digi-Key (1528-1074-ND) | 1 | 1.95 | 1.95
 12.5mm 3V CR1220 Lithium Battery | Jauch Quartz (CR 1220 JAUCH SB) | Digi-Key (1908-CR1220JAUCHSB-ND) | 1 | 1.09 | 1.09
