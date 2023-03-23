@@ -10,7 +10,7 @@ Welcome to the LIQ_HD wiki!
 Item | Manufacturer (Product #) | Distributor (Product #) | Qty. | Price/Unit ($USD) | Total ($USD)
 -- | -- | -- | -- | -- | --
 *Arduino Mega 2560 Rev3 | Arduino (A000067) | Digi-Key (1050-1018-ND) | 1 | 48.40 | 48.40
-2.8” Capacitive Touch Shield | Adafruit (1947) | Digi-Key (1528-1050-ND) | 1 | 44.95 | 44.95
+**2.8” Capacitive Touch Shield | Adafruit (1947) | Digi-Key (1528-1050-ND) | 1 | 44.95 | 44.95
 Adafruit Data Logging Shield | Adafruit (1141) | Digi-Key (1528-1044-ND) | 1 | 13.95 | 13.95
 Shield Stacking Headers for Arduino | Adafruit (85) | Digi-Key (1528-1074-ND) | 1 | 1.95 | 1.95
 12.5mm 3V CR1220 Lithium Battery | Jauch Quartz (CR 1220 JAUCH SB) | Digi-Key (1908-CR1220JAUCHSB-ND) | 1 | 1.09 | 1.09
@@ -29,14 +29,15 @@ Kable Kontrol™ Heat Shrink Tubing - 2:1 Polyolefin – 1/8” - 10’ Black | 
 Translucent Clear PRO Series PETG Filament - 2.85mm (1kg) (or equivalent) | MatterHackers (M-A9A-GJF6) | MatterHackers (M-A9A-GJF6) | 1 | 55.00 | 55.00
 Black PRO Series PETG Filament - 2.85mm (1kg) (or equivalent) | MatterHackers (M-M82-QGPE) | MatterHackers (M-M82-QGPE) | 2 | 55.00 | 110
 Purple MH Build Series PLA Filament - 2.85mm (1kg) (or equivalent) | MatterHackers(M-ZR7-0EQU) | MatterHackers(M-ZR7-0EQU) | 1 | 20.87 | 20.87
-Food Safe Clear Epoxy Resin 1 Gallon | ZDSpoxy (B07VZBC6CZ) or **ArtResin (AR1GAL) | Amazon (727040490164) or **ArtResin (AR1GAL) | 1 | 89.98 or 129.00 | 89.98 or 129.00
+Food Safe Clear Epoxy Resin 1 Gallon | ZDSpoxy (B07VZBC6CZ) or ***ArtResin (AR1GAL) | Amazon (727040490164) or ***ArtResin (AR1GAL) | 1 | 89.98 or 129.00 | 89.98 or 129.00
 One-Hole Rubber Stoppers Size 5.5 – Pack of 28 | Grainger (16ZD52) | Grainger (16ZD52) | 2 | 22.71 | 45.42
 1.5” Straight Sipper Tube (custom order request) | Ancare (OT-99) | Ancare (OT-99) | 36 | 1.77 | 63.72
 ¼” Conductive Copper Tape | Bertech (CFT-1/4) | Digi-Key (4393-CFT-1/4-ND) | 1 | 11.84 | 11.84
   |   |   |   |   |Total | 656.66
   |   |   |   |   |Average Price per Cage | 36.48
 *Alternatively, Adafruit Grand Central M4 Express featuring the SAMD51 (Adafruit 4064 - $39.95). NOT FULLY TESTED.
-**ArtResin is USA made with its food-safe testing/certifications [readily available](https://www.artresin.com/blogs/artresin/artresin-passes-food-safety-tests)
+**Updated from original resistive touchscreen (discontinued) 
+***ArtResin is USA made with its food-safe testing/certifications [readily available](https://www.artresin.com/blogs/artresin/artresin-passes-food-safety-tests)
 
 
 ### Tools for assembly
