@@ -33,8 +33,8 @@ Food Safe Clear Epoxy Resin 1 Gallon | ZDSpoxy (B07VZBC6CZ) or ***ArtResin (AR1G
 One-Hole Rubber Stoppers Size 5.5 – Pack of 28 | Grainger (16ZD52) | Grainger (16ZD52) | 2 | 22.71 | 45.42
 1.5” Straight Sipper Tube (custom order request) | Ancare (OT-99) | Ancare (OT-99) | 36 | 1.77 | 63.72
 ¼” Conductive Copper Tape | Bertech (CFT-1/4) | Digi-Key (4393-CFT-1/4-ND) | 1 | 11.84 | 11.84
-  |   |   |   |   |Total | 656.66
-  |   |   |   |   |Average Price per Cage | 36.48
+  |   |   |   |   |Total | 596.66
+  |   |   |   |   |Average Price per Cage | 33.15
 
 *Alternatively, Adafruit Grand Central M4 Express featuring the SAMD51 (Adafruit 4064 - $39.95). NOT FULLY TESTED.
 
